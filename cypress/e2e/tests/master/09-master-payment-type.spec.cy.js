@@ -126,13 +126,13 @@ describe('Payment Type', () => {
                     
                     cy.get('#paytyp').clear()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.text-sm', '11.1', 'Upon clicking the "Save" button:', 'Description * is required', assertionResults, failureMessages)
 
                     cy.get('#paytyp').type('Cash')
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -183,7 +183,7 @@ describe('Payment Type', () => {
 
                     cy.checkValue('#paytyp', 'No Reference No.', 'Upon encoding data:', data[key].paymentType, assertionResults, failureMessages)
                     
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -220,7 +220,7 @@ describe('Payment Type', () => {
 
                     cy.checkLabelCaption('.Toastify__toast-body', '15.1', 'Upon Clicking the "Save" button:', 'Please use only the following approved special characters: % & ( ) / - .', assertionResults, failureMessages) 
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     // cy.get('#paytyp').should('be.empty')
 
@@ -236,7 +236,7 @@ describe('Payment Type', () => {
 
                     cy.get('#paytyp').clear().type(data[key].paymentType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -294,7 +294,7 @@ describe('Payment Type', () => {
 
                 cy.get('#paytyp').type(specificPaymentType.editPaymentType)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -330,7 +330,7 @@ describe('Payment Type', () => {
                     
                     cy.checkLabelCaption('.h-\\[500px\\] > h1', '24.3', 'Upon clicking the "Delete" button on pager U/I', 'Do you want to delete: ' + data[key].paymentType + ' ?', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

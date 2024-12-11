@@ -60,7 +60,7 @@ describe("Transaction 1", () => {
 
   it("Cash In" , () => {
 
-    cy.get(':nth-child(2) > .sc-beySPh').click()
+    cy.get(':nth-child(2) > .sc-blHHSb').click()
     cy.contains("Cash Fund").should('be.enabled').click()
       cy.get('.my-4 > :nth-child(2) > :nth-child(2) > .font-montserrat').click().wait(500)
       for (let i = 0; i < 3; i++){
@@ -73,8 +73,8 @@ describe("Transaction 1", () => {
   })
   
     it("1 Pax with Regular Transaction and Service Charge", () => {
-      cy.get(":nth-child(3) > .sc-beySPh").click().wait(2000);
-      cy.get(".px-8").should("have.text", "Select Pricelist").wait(2000);
+      cy.get(":nth-child(3) > .sc-beySPh").click().wait(2000); 
+      cy.get(".px-8").should("have.text", "Add new transaction").wait(2000);
       cy.get("#postypcde").select("Dine-In").wait(2000);
       cy.get("#warcde").select("Jollibee 1").wait(2000);
       cy.contains("Proceed").click();

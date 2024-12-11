@@ -119,7 +119,7 @@ describe('Receipt Footer Set Up', () => {
                     
                     cy.checkInputMaxLength('#footermsg5', 50, '35.1', 'Upon Encoding in "Line Message 5" Textbox:', assertionResults, failureMessages)    
                     
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
                 }
@@ -175,7 +175,7 @@ describe('Receipt Footer Set Up', () => {
             
         cy.get('#footermsg5').clear()
 
-        cy.get('.border-blue-500').click()
+        cy.get('.border-green-500').click()
 
         cy.wait(2000)
 
@@ -289,7 +289,7 @@ describe('Receipt Footer Set Up', () => {
 
                   cy.checkValue('#footermsg5', '16.1', 'After Encoding in "Line Message 5" Textbox:', data[key].lineMsg5, assertionResults, failureMessages)
                   
-                  cy.get('.border-blue-500').click()
+                  cy.get('.border-green-500').click()
 
                   cy.wait(2000)
 

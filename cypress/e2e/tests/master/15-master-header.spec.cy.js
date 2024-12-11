@@ -106,7 +106,7 @@ describe('Receipt Header Set Up', () => {
                     // cy.checkInputMaxLength('#postrmno', 50, '34.1', 'Upon Encoding in "Terminal No. 4" Textbox:', assertionResults, failureMessages)
                           
                     
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -152,7 +152,7 @@ describe('Receipt Header Set Up', () => {
 
         // cy.get('#postrmno').clear()
 
-        cy.get('.border-blue-500').click()
+        cy.get('.border-green-500').click()
 
         cy.wait(2000)
 
@@ -289,7 +289,7 @@ describe('Receipt Header Set Up', () => {
                     //     .type(data[key].terminalNo)
                     
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.Toastify__toast-body', '15.1', 'Upon Clicking the "Update" button:', 'Successfully updated.', assertionResults, failureMessages)
 

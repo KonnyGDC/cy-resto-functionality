@@ -150,7 +150,7 @@ describe('Special Request', () => {
 
                     cy.get('#modcde').clear().type(data[key].specialReq)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.text-sm', '11.2', 'Upon clicking the "Save" button:', 'Item Subclassification * is required', assertionResults, failureMessages)
 
@@ -162,7 +162,7 @@ describe('Special Request', () => {
 
                     cy.wait(2000)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -176,7 +176,7 @@ describe('Special Request', () => {
 
                     cy.get('.select__menu-list--is-multi').contains('.select__option', data[0].itemSubclass).click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -228,7 +228,7 @@ describe('Special Request', () => {
 
                     cy.get('.select__menu-list--is-multi').contains('.select__option', data[key].itemSubclass).click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -253,7 +253,7 @@ describe('Special Request', () => {
                     
                     cy.wait(4000)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
                 }
 
                 else if (data[key].specialReq === "© ™ ® à á â ñ ä ¢ £ ¥ € ! @ # $ ^ * _ + = < > ? ` ~ \" | \\ [ ] ; :") {
@@ -268,7 +268,7 @@ describe('Special Request', () => {
 
                     cy.get('.select__menu-list--is-multi').contains('.select__option', data[key].itemSubclass).click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(4000)
 
@@ -285,7 +285,7 @@ describe('Special Request', () => {
 
                     cy.get('.select__menu-list--is-multi').contains('.select__option', data[key].itemSubclass).click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -351,7 +351,7 @@ describe('Special Request', () => {
 
                 cy.get('.select__menu-list--is-multi').contains('.select__option', specificSpecialReq.editItemSubclass).click()
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(4000)
 
@@ -395,7 +395,7 @@ describe('Special Request', () => {
 
                     cy.validateElements('delete-confirm-el.json', '26.3', 'Upon clicking the "Upon clicking the Delete" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkElementInvisibility('.shadow-lg', '26.4.1', 'Upon Clicking the "Cancel" button:', 'The "Delete Confirmation" modal window still visible.', assertionResults, failureMessages)
 

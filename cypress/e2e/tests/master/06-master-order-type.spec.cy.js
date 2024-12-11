@@ -131,7 +131,7 @@ describe('Order Type', () => {
 
                     cy.get('#postypdsc').clear().type(data[key].dineType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -141,7 +141,7 @@ describe('Order Type', () => {
 
                     cy.get('#postypdsc').clear().should('be.empty')
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
                     
                     cy.wait(2000)
 
@@ -155,7 +155,7 @@ describe('Order Type', () => {
 
                     cy.get('#ordertyp').select(data[0].orderType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -207,7 +207,7 @@ describe('Order Type', () => {
 
                     cy.get('#ordertyp').select(data[key].orderType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -228,7 +228,7 @@ describe('Order Type', () => {
 
                     cy.get('#ordertyp').select(data[key].orderType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
                 }
 
                 else if (data[key].dineType === "© ™ ® à á â ñ ä ¢ £ ¥ € ! @ # $ ^ * _ + = < > ? ` ~ \" | \\ [ ] ; :") {
@@ -243,7 +243,7 @@ describe('Order Type', () => {
 
                     cy.get('#ordertyp').select(data[key].orderType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000) 
 
@@ -258,7 +258,7 @@ describe('Order Type', () => {
 
                     cy.get('#ordertyp').select(data[key].orderType)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -324,7 +324,7 @@ describe('Order Type', () => {
 
                 cy.get('#ordertyp').select(specificOrderType.editOrderType)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -366,7 +366,7 @@ describe('Order Type', () => {
 
                     cy.validateElements('delete-confirm-el.json', '27.3', 'Upon clicking the "Add" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

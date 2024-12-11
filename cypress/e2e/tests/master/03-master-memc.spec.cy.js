@@ -122,7 +122,7 @@ describe('MEMC', () => {
 
                         cy.get('#codedsc').clear().type(data[key].memc)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(4000)
 
@@ -140,7 +140,7 @@ describe('MEMC', () => {
 
                         cy.get('#value').clear().type(data[0].value)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.checkLabelCaption('.Toastify__toast-body', '15.1', 'Upon Clicking the "Save" button:', 'Duplicate entry! Kindly check your inputs', assertionResults, failureMessages) 
 
@@ -186,7 +186,7 @@ describe('MEMC', () => {
 
                         cy.get('#value').clear().type(data[key].value)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -205,7 +205,7 @@ describe('MEMC', () => {
 
                         cy.get('#value').clear().type(data[key].value)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                     }
 
@@ -219,7 +219,7 @@ describe('MEMC', () => {
 
                         cy.get('#value').clear().type(data[key].value)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy. wait(2000)
                         
@@ -238,7 +238,7 @@ describe('MEMC', () => {
 
                         cy.get('#value').clear().type(data[key].value)
 
-                        cy.get('.border-blue-500').click()  
+                        cy.get('.border-green-500').click()  
                         
                         cy. wait(2000)
 
@@ -295,7 +295,7 @@ describe('MEMC', () => {
 
                 cy.wait(4000)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -335,7 +335,7 @@ describe('MEMC', () => {
 
                     cy.validateElements('delete-confirm-el.json', '30.3', 'Upon clicking the "Add" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

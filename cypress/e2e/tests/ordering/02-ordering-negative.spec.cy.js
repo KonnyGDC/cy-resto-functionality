@@ -24,7 +24,7 @@ describe("Ordering ", () => {
     .should('have.text', 'Are you sure you want to cancel this transaction?')
     .wait(500)
     // Click Confirm
-    cy.get('.border-blue-500').click().wait(2000)
+    cy.get('.border-green-500').click().wait(2000)
     cy.checkElementVisibility('.Toastify__toast-bodyg', '0', 'Upon Clicking the "Confirm" button in cancelling transaction:', 'The notification message with text "Transaction Successfully Cancelled." was not visible or active.', assertionResults, failureMessages)
     // cy.get('.Toastify__toast-body')
     // .should('have.text', 'Transaction Successfully Cancelled.')
@@ -39,11 +39,11 @@ describe("Ordering ", () => {
     cy.get('section > h1')
     .should('have.text', 'Are you sure you want to cancel this transaction?')
     .wait(500)
-    cy.get('.border-blue-500').click({force:true}).wait(2000)
+    cy.get('.border-green-500').click({force:true}).wait(2000)
     cy.get('.Toastify__toast-body')
     .should('have.text', 'Transaction Successfully Cancelled.')
     .wait(1000)
-    cy.checkElementVisibility('.shadow-lg', '0', 'Upon Clicking the "Confirm" button in cancelling transaction:', 'The "Select Pricelist" modal window was not visible or active.', assertionResults, failureMessages)
+    cy.checkElementVisibility('.shadow-lg', '0', 'Upon Clicking the "Confirm" button in cancelling transaction:', 'The "Add new transaction" modal window was not visible or active.', assertionResults, failureMessages)
     cy.checkHeaderTitle('.px-8', '0', 'Upon clicking the "Confirm" button', 'Select Pricelist', assertionResults, failureMessages)
     cy.get("#postypcde").select("Dine-In").wait(2000);
     cy.get("#warcde").select("Jollibee 1").wait(2000);
@@ -128,7 +128,7 @@ describe("Ordering ", () => {
    cy.get('#itmqty').type('0',{force:true}).wait(2000)
   //  cy.get('#itmqty').should('have.value', '1').wait(2000)
    cy.checkValue('#itmqty', '0', 'Upon clicking the Confirm:', '10', assertionResults, failureMessages) 
-   cy.get('.border-blue-500').click({force:true}).wait(1000)
+   cy.get('.border-green-500').click({force:true}).wait(1000)
    cy.get('.px-8').should('not.exist').wait(1000)
    cy.get('.Toastify__toast-body')
    .should("have.text", "Item Quantity Changed.").wait(500)
@@ -163,7 +163,7 @@ describe("Ordering ", () => {
     cy.get('#takeOut').should('have.value', '-1').wait(1000)
 
     //Should be taking an alert || Error message
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.Toastify__toast-body')
     .should('have.text', 'Dine type quantity must be equal to selected item quantity.')
 
@@ -175,7 +175,7 @@ describe("Ordering ", () => {
     cy.get('#takeOut').click().type('7').wait(500)
     cy.get('#takeOut').should('have.value', '7').wait(500)
     //Should be taking an alert || Error message
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.Toastify__toast-body')
     .should('have.text', 'Dine type quantity must be equal to selected item quantity.')
     cy.get('.Toastify__toast-body').click()
@@ -202,7 +202,7 @@ describe("Ordering ", () => {
    cy.get('.px-8').should('have.text', 'Add Special Request(s)')
    cy.get('.w-\\[100\\%\\] > .mb-2').should('have.text', 'Others')
    cy.get('#takeOut').clear({force:true}).type('{backspace}').should('be.empty')
-   cy.get('.border-blue-500').click()
+   cy.get('.border-green-500').click()
   // Alert Message Validation
   cy.wait(2000)
   cy.checkLabelCaption('.Toastify__toast-body', '0', 'Upon clicking the "Update" button on Add Special Request(s)', 'Please select or add a special request.', assertionResults, failureMessages)
@@ -229,13 +229,13 @@ describe("Ordering ", () => {
     cy.get('.p-1 > .mb-2').should('have.text', 'Select reason *').wait(500)
     cy.get('.w-\\[100\\%\\] > .mb-2')
     .should('have.text', 'Other free reason *').wait(500)
-    cy.get('.border-blue-500').click().wait(500)
+    cy.get('.border-green-500').click().wait(500)
     cy.get('.text-sm').should('have.text', 'Select reason * is required')
     .wait(500)
 
    // VALIDATION OF OTHER SPECIAL CHARACTER
     cy.get('.me-1').click().wait(500)
-    cy.get('.border-blue-500').click().wait(500)
+    cy.get('.border-green-500').click().wait(500)
     cy.get('.text-sm').should('have.text', 'Other free reason * is required')
     .wait(500)
     cy.get('.border-red-500').click().wait(500)
@@ -260,21 +260,21 @@ describe("Ordering ", () => {
     cy.get('.py-3 > .mb-2').should('have.text', 'Override Price').wait(500)
     // // 0 VALUE IN PRICE OVERRIDE VALIDATION
     // cy.get('.py-3 > .undefined').should('have.value', '0').wait(500)
-    // cy.get('.border-blue-500').click().wait(500)
+    // cy.get('.border-green-500').click().wait(500)
     // cy.get('.Toastify__toast-body').should('have.text', 'Invalid Price')
     // .wait(500)
     // cy.get('.Toastify__toast-body').click().wait(2000)
     // // BLANK OVERRIDE VALIDATION
     // cy.get('.py-3 > .undefined').click().clear()
     // cy.get('.py-3 > .undefined').should('have.value', '').wait(500)
-    // cy.get('.border-blue-500').click().wait(500)
+    // cy.get('.border-green-500').click().wait(500)
     // cy.get('.Toastify__toast-body').should('have.text', 'Please input Price')
     // cy.get('.Toastify__toast-body').click()
 
     // POSITIVE VALUE INPUT
     cy.get('.py-3 > .undefined')
     .realClick({force:true}).clear().realType('1000',{force:true})
-    cy.get('.border-blue-500').click({force:true})
+    cy.get('.border-green-500').click({force:true})
     cy.get('.Toastify__toast-body')
     .should('have.text', 'Price Overridden Successfully.').wait(500)
     cy.get('.Toastify__toast-body').realClick({force:true})
@@ -331,18 +331,18 @@ describe("Ordering ", () => {
     cy.get('.mt-9 > label')
     .should('have.text', 'Select item you want discount to be applied.') 
     cy.get('#discounts > :nth-child(1) > .mb-2').should('have.text', 'Type of Discount *')
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.text-sm')
     .should('have.text', 'Type of Discount * is required')
     cy.get('#discde').select('Senior').wait(1000)
-    cy.get('.border-blue-500').click().wait(500)
+    cy.get('.border-green-500').click().wait(500)
     cy.get('.Toastify__toast-body')
     .should('have.text', 'No item selected. Unable to proceed.')
     cy.get('.Toastify__toast-body').click().wait(1000)
     cy.get('.justify-end').should('have.text', 'Select All').wait(1000)
     cy.get('#orderitmid').click().wait(1000)
     cy.get('.justify-end').should('have.text', 'Unselect All')
-    cy.get('.border-blue-500').click().wait(500)
+    cy.get('.border-green-500').click().wait(500)
 
     //VALIDATION OF DISCOUNT MODAL
     cy.get('#discountUser > :nth-child(1) > .mb-2')
@@ -415,14 +415,14 @@ describe("Ordering ", () => {
    cy.get('section > h1')
    .should('have.text', 'Are you sure you want to cancel this transaction?')
    .wait(500)
-   cy.get('.border-blue-500').click().wait(1000)
+   cy.get('.border-green-500').click().wait(1000)
    cy.get('.Toastify__toast-body')
    .should('have.text', 'Transaction Successfully Cancelled.')
    .wait(1000)
    cy.get('.Toastify__toast-body').click().wait(1000)
 
    //PAYMENT TRANASCTION
-   cy.get(".px-8").should("have.text", "Select Pricelist").wait(2000);
+   cy.get(".px-8").should("have.text", "Add new transaction").wait(2000);
    cy.get("#postypcde").select("Dine-In");
    cy.get("#warcde").select("Jollibee 1");
    cy.contains("Proceed").click();
@@ -471,7 +471,7 @@ describe("Ordering ", () => {
    .should('have.text', 'CASH Payment')
   //  cy.get('.underline').should('have.text', '₱80.00')
    cy.checkText('.underline', '0', 'Upon clicking the CASH button:', '₱80.00', assertionResults, failureMessages) 
-   cy.get('.border-blue-500').click().wait(1000)
+   cy.get('.border-green-500').click().wait(1000)
    cy.get('.flex-row > :nth-child(1)').should('have.text', 'CASH')
   //  cy.get('.me-1').should('have.text', '80.00')
   cy.checkText('.me-1', '0', 'Upon clicking the CASH button:', '80.00', assertionResults, failureMessages) 
@@ -546,7 +546,7 @@ describe("Ordering ", () => {
    .should('have.text', 'Contact No.')
    cy.get(':nth-child(4) > .mb-2')
    .should('have.text', 'Tin #')
-   cy.get('.border-blue-500').click()
+   cy.get('.border-green-500').click()
    cy.wait(1000)
   //MODAL PAYMENT VALIDATION THAT ALREADY PAID
    cy.get('.ml-5 > .mb-5 > :nth-child(1) > :nth-child(1)')
@@ -588,7 +588,7 @@ describe("Ordering ", () => {
     cy.checkText('.underline', '0', 'Upon clicking the Cash button on Payment:', '₱82.79', assertionResults, failureMessages) 
     // cy.get('.underline')
     // .should('have.text', '₱82.79')
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.my-5 > .grid > :nth-child(1)').click().wait(500)
     cy.get('#postTransactionV2').should('have.text', 'Transaction Complete.')
     cy.checkForFailure(assertionResults, failureMessages)
@@ -599,7 +599,7 @@ describe("Ordering ", () => {
   // OPEN NEW TRANSACTION FOR (VOID, REFUND, REPRINTS)
   it("Open new transaction", () => {
     cy.wait(1000)
-    cy.get(".px-8").should("have.text", "Select Pricelist");
+    cy.get(".px-8").should("have.text", "Add new transaction");
     cy.get("#postypcde").select("Dine-In");
     cy.get("#warcde").select("Jollibee 1");
     cy.contains("Proceed").click();
@@ -648,14 +648,14 @@ describe("Ordering ", () => {
     cy.get('.p-1 > .mb-2').should('have.text', 'Select reason *')
     cy.get('.m-0').should('have.text', 'Others')
     cy.get('.w-\\[100\\%\\] > .mb-2').should('have.text', 'Other void reason *')
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.text-sm').should('have.text', 'Select reason * is required')
     cy.get('.me-1').click().wait(1000) //CHECK THE CHECKBOX
-    cy.get('.border-blue-500').click().wait(1000)
+    cy.get('.border-green-500').click().wait(1000)
     cy.get('.text-sm').should('have.text', 'Other void reason * is required')
     cy.get('.me-1').click().wait(1000) //UNCHECK THE CHECKBOX
     cy.get('#voidreason').select('Incorrect Order Entry').wait(1000)
-    cy.get('.border-blue-500').click()
+    cy.get('.border-green-500').click()
     cy.wait(2000)
     cy.get('.Toastify__toast-body',{ timeout: 10000 })
     .should('have.text', 'Transaction Void Successful').wait(500)
@@ -678,14 +678,14 @@ describe("Ordering ", () => {
     cy.get('.p-1 > .mb-2').should('have.text', 'Select reason *')
     cy.get('.w-\\[100\\%\\] > .mb-2')
     .should('have.text', 'Other refund reason *')
-    cy.get('.border-blue-500').click()
+    cy.get('.border-green-500').click()
     cy.get('.text-sm').should('have.text', 'Select reason * is required')
     cy.get('.me-1').click()
-    cy.get('.border-blue-500').click()
+    cy.get('.border-green-500').click()
     cy.get('.text-sm').should('have.text', 'Other refund reason * is required')
     cy.get('.me-1').click()
     cy.get('#refundreason').select('Food Quality Issue')
-    cy.get('.border-blue-500').click()
+    cy.get('.border-green-500').click()
 
 
     // VALIDATE REFUND MODAL

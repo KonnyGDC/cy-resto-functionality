@@ -136,7 +136,7 @@ describe('Price List', () => {
 
                         cy.checkValue('#prcdsc', '0', 'After encoding data', data[key].pricelist, assertionResults, failureMessages)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.checkLabelCaption('.text-sm', '13.1', 'Upon clicking the "Save" button:', 'Price List * is required', assertionResults, failureMessages)
                         
@@ -144,7 +144,7 @@ describe('Price List', () => {
 
                         cy.get('#postypcde').select('Dine-In')
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -198,7 +198,7 @@ describe('Price List', () => {
 
                         cy.checkValue('#prcdsc', '0', 'After encoding data', data[key].pricelist, assertionResults, failureMessages)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -222,7 +222,7 @@ describe('Price List', () => {
 
                         cy.get('#postypcde').select(data[key].ordertype)
 
-                        // cy.get('.border-blue-500').click()
+                        // cy.get('.border-green-500').click()
 
                         // cy.wait(2000)
 
@@ -239,7 +239,7 @@ describe('Price List', () => {
                         
                         cy.get('#postypcde').select(data[key].ordertype)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -259,7 +259,7 @@ describe('Price List', () => {
 
                         cy.get('#postypcde').select(data[key].ordertype)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -325,7 +325,7 @@ describe('Price List', () => {
                     
                     cy.get('#selectAll').click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.get('.pl-10 > .flex').click()
                 }
@@ -372,7 +372,7 @@ describe('Price List', () => {
 
             cy.get('#postypcde').select(specificpricelist.editordertype)
 
-            cy.get('.border-blue-500').click()
+            cy.get('.border-green-500').click()
 
             cy.wait(2000)
 
@@ -408,7 +408,7 @@ describe('Price List', () => {
                     
                     cy.checkLabelCaption('.h-\\[500px\\] > h1', '30.3', 'Upon clicking the "Delete" button on pager UI','Do you want to delete: ' + data[key].pricelist + ' ?', assertionResults, failureMessages);
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

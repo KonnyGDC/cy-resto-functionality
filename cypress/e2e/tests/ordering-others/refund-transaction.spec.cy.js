@@ -31,7 +31,7 @@ describe("Refund Transaction", () => {
     );
 
     cy.wait(2000);
-    cy.get(".px-8").should("have.text", "Select Pricelist");
+    cy.get(".px-8").should("have.text", "Add new transaction");
     cy.get("#postypcde").select("Dine-In");
     cy.get("#warcde").select("Jollibee 1");
     cy.contains("Proceed").click();

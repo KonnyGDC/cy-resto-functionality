@@ -143,7 +143,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#cashioreason').clear().type(data[key].cashioreason)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
 
@@ -153,7 +153,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[key].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.text-sm', '13.1', 'Upon clicking the "Save" button:', 'Description * is required', assertionResults, failureMessages)
 
@@ -163,7 +163,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[4].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -213,7 +213,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[key].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -236,7 +236,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[key].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
                 }
@@ -251,7 +251,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[key].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
 
@@ -266,7 +266,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.get('#type').select(data[key].type)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.Toastify__toast-body', '4.1', 'Upon Clicking the "Save" button:', 'Successfully saved.', assertionResults, failureMessages) 
 
@@ -327,7 +327,7 @@ describe('Cash In and Out Reason', () => {
 
                 cy.get('#type').select(specificcashioreason.edittype)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -368,7 +368,7 @@ describe('Cash In and Out Reason', () => {
 
                     cy.validateElements('delete-confirm-el.json', '30.3', 'Upon clicking the "Delete" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

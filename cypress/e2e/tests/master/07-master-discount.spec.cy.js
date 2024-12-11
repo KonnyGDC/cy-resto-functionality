@@ -134,7 +134,7 @@ describe('Discount', () => {
 
                         cy.get('#disdsc').clear()
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.checkLabelCaption('div:contains("Code *")', '33.2', 'Upon clicking the "Save" button:', 'Code * is required', assertionResults, failureMessages)
 
@@ -158,7 +158,7 @@ describe('Discount', () => {
 
                         cy.get('#ODNo').click()
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -272,7 +272,7 @@ describe('Discount', () => {
                             cy.get('#ODNo').click()
                         }
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -357,7 +357,7 @@ describe('Discount', () => {
                             cy.get('#ODNo').click()
                         }
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                     }
 
@@ -436,7 +436,7 @@ describe('Discount', () => {
                             cy.get('#ODNo').click()
                         }
 
-                        cy.get('.border-blue-500').click() 
+                        cy.get('.border-green-500').click() 
 
                         cy.wait(2000)
 
@@ -517,7 +517,7 @@ describe('Discount', () => {
                             cy.get('#ODNo').click()
                         }
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -644,7 +644,7 @@ describe('Discount', () => {
                 cy.get('#ODNo').click()
             }
 
-            cy.get('.border-blue-500').click()
+            cy.get('.border-green-500').click()
 
             cy.wait(2000)
 
@@ -680,7 +680,7 @@ describe('Discount', () => {
                     
                     cy.checkLabelCaption('.h-\\[500px\\] > h1', '63.3', 'Upon clicking the "Delete" button on pager UI', 'Do you want to delete: ' + data[key].discountDesc + ' ?', assertionResults, failureMessages);
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

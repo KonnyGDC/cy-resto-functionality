@@ -127,13 +127,13 @@ describe('Item Classification', () => {
                     
                     cy.get('#itmcladsc').clear()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.text-sm', '10.1', 'Upon clicking the "Save" button:', 'Description * is required', assertionResults, failureMessages)
                     
                     cy.get('#itmcladsc').type(data[0].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -175,7 +175,7 @@ describe('Item Classification', () => {
 
                     cy.get('#itmcladsc').clear().type(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -197,7 +197,7 @@ describe('Item Classification', () => {
 
                     // cy.checkElementVisibility('.Toastify__toast-body', '16.2', 'Upon encoding data:', 'The validation message "Please limit your input to 50 characters." was not visible.', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(4000)
 
@@ -209,7 +209,7 @@ describe('Item Classification', () => {
 
                     cy.checkLabelCaption('.Toastify__toast-body', '14.1', 'Upon Clicking the "Save" button:', 'Please use only the following approved special characters: % & ( ) / - .', assertionResults, failureMessages) 
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkElementVisibility('.shadow-lg', '14.2.1', 'Upon clicking the "Save" button:', 'The "Add Item Classification" modal window was not visible or active.', assertionResults, failureMessages)
                 }
@@ -220,7 +220,7 @@ describe('Item Classification', () => {
 
                     cy.get('#itmcladsc').clear().type(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.Toastify__toast-body', '4.1', 'Upon Clicking the "Save" button:', 'Successfully saved.', assertionResults, failureMessages) 
 
@@ -271,7 +271,7 @@ describe('Item Classification', () => {
 
             cy.get('#itmcladsc').type(specificItemClass.editItemClass)
 
-            cy.get('.border-blue-500').click()
+            cy.get('.border-green-500').click()
 
             cy.checkLabelCaption('.Toastify__toast-body', '22.1', 'Upon Clicking the "Save" button:', 'Successfully updated.', assertionResults, failureMessages)
 
@@ -305,7 +305,7 @@ describe('Item Classification', () => {
                     
                     cy.checkLabelCaption('.h-\\[500px\\] > h1', '41.3', 'Upon clicking the "Delete" button on pager UI', 'Do you want to delete: ' + data[key].editItemClass + ' ?', assertionResults, failureMessages);
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

@@ -14,7 +14,7 @@ describe("Transaction 12", () => {
   it("1 Pax with MEMC PWD Discount and Service Charge", () => {
     cy.wait(2000);
 
-    cy.get(".px-8").should("have.text", "Select Pricelist").wait(2000);
+    cy.get(".px-8").should("have.text", "Add new transaction").wait(2000);
     cy.get("#postypcde").select("Dine-In").wait(2000);
     cy.get("#warcde").select("Jollibee 1").wait(2000);
     cy.contains("Proceed").click();

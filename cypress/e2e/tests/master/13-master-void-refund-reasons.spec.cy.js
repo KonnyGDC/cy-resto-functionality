@@ -125,7 +125,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.get('#voidcde').clear()
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(4000)
 
@@ -133,7 +133,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.get('#voidcde').type('Incorrect Order Entry')
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -179,7 +179,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.get('#voidcde').clear().type(data[key].voidReasons)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
                         
                         cy.wait(2000)
 
@@ -201,7 +201,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.checkInputMaxLength('#voidcde', 50, '17.1', 'Upon Encoding in "Card Type" Textbox:', assertionResults, failureMessages)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         // cy.wait(4000)
 
@@ -217,7 +217,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.checkLabelCaption('.Toastify__toast-body', '16.1', 'Upon encoding not allowed special characters:', 'Please use only the following approved special characters: % & ( ) / - .', assertionResults, failureMessages)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -233,7 +233,7 @@ describe('Void/Refund Reasons', () => {
 
                         cy.get('#voidcde').clear().type(data[key].voidReasons)
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                         cy.wait(2000)
 
@@ -295,7 +295,7 @@ describe('Void/Refund Reasons', () => {
 
                 cy.get('#voidcde').type(specificVoidReasons.editVoidReasons)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -331,7 +331,7 @@ describe('Void/Refund Reasons', () => {
                     
                     cy.checkLabelCaption('.h-\\[500px\\] > h1', '24.3', 'Upon clicking the "Delete" button on pager UI', 'Do you want to delete: ' + data[key].voidReasons + ' ?', assertionResults, failureMessages);
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

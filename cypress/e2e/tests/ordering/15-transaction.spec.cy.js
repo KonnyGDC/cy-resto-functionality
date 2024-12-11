@@ -12,7 +12,7 @@ describe("Transaction 13", () => {
   });
 
   it("1 Pax with Regular Transaction", () => {
-    cy.get(".px-8").should("have.text", "Select Pricelist").wait(2000);
+    cy.get(".px-8").should("have.text", "Add new transaction").wait(2000);
     cy.get("#postypcde").select("Dine-In").wait(2000);
     cy.get("#warcde").select("Jollibee 1").wait(2000);
     cy.contains("Proceed").click();
@@ -68,7 +68,7 @@ describe("Transaction 13", () => {
     );
 
     cy.wait(2000);
-    cy.get(".px-8").should("have.text", "Select Pricelist");
+    cy.get(".px-8").should("have.text", "Add new transaction");
     cy.get("#postypcde").select("Dine-In");
     cy.get("#warcde").select("Jollibee 1");
     cy.contains("Proceed").click();

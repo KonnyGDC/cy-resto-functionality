@@ -144,7 +144,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itemsubclassdsc').clear().type(data[key].itemSubclass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
 
@@ -154,7 +154,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.text-sm', '13.1', 'Upon clicking the "Save" button:', 'Item Subclassification * is required', assertionResults, failureMessages)
 
@@ -164,7 +164,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[4].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -214,7 +214,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -237,7 +237,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
                 }
@@ -252,7 +252,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(6000)
 
@@ -267,7 +267,7 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').select(data[key].itemClass)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.checkLabelCaption('.Toastify__toast-body', '4.1', 'Upon Clicking the "Save" button:', 'Successfully saved.', assertionResults, failureMessages) 
 
@@ -328,7 +328,7 @@ describe('Item Subclassification', () => {
 
                 cy.get('#itmclacde').select(specificItemSubclass.editItemClass)
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -369,7 +369,7 @@ describe('Item Subclassification', () => {
 
                     cy.validateElements('delete-confirm-el.json', '30.3', 'Upon clicking the "Delete" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

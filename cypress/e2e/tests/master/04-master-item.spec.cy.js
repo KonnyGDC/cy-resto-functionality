@@ -337,7 +337,7 @@ describe('Item', () => {
 
                     cy.get('#itmdsc').clear()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(4000)
 
@@ -396,7 +396,7 @@ describe('Item', () => {
 
                     cy.get('#taxcde').select('VATABLE')
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -650,7 +650,7 @@ describe('Item', () => {
                         cy.get('#chkcombo').should('not.be.checked')
                     }
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -774,7 +774,7 @@ describe('Item', () => {
 
                     // cy.get('.select__menu-list--is-multi').contains('.select__option', data[key].itemSubclass).click()
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -891,7 +891,7 @@ describe('Item', () => {
                         cy.get('#chkcombo').should('not.be.checked')
                     }
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
                     
@@ -1050,7 +1050,7 @@ describe('Item', () => {
                         cy.get('#chkcombo').should('not.be.checked')
                     }
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(2000)
 
@@ -1191,7 +1191,7 @@ describe('Item', () => {
                     }
                 }
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 cy.wait(2000)
 
@@ -1233,7 +1233,7 @@ describe('Item', () => {
 
                     cy.validateElements('delete-confirm-el.json', '97.3', 'Upon clicking the "Upon clicking the Delete" button on pager U/I:', assertionResults, failureMessages)
 
-                    cy.get('.border-blue-500').click()
+                    cy.get('.border-green-500').click()
 
                     cy.wait(3000)
 

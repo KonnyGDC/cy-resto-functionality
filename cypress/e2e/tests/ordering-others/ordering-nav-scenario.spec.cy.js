@@ -45,7 +45,7 @@ describe('Ordering', () => {
 
                 cy.get('body').then(($body) => {
 
-                    // if "select pricelist" is visible will do this actions
+                    // if "Add new transaction" is visible will do this actions
                     if ($body.find('.px-8').is(':visible')) {
                         
                         cy.get('.px-8').should('have.text', 'Select Pricelist')
@@ -54,7 +54,7 @@ describe('Ordering', () => {
 
                         cy.get('#warcde').select('Jollibee 3')
 
-                        cy.get('.border-blue-500').click()
+                        cy.get('.border-green-500').click()
 
                     } else {
                         
@@ -72,7 +72,7 @@ describe('Ordering', () => {
 
                 cy.get('#warcde').select('Jollibee 3')
 
-                cy.get('.border-blue-500').click()
+                cy.get('.border-green-500').click()
 
                 // just to assert if successfully navigated to ordering module
                 cy.get('.bg-black > .font-extrabold > :nth-child(1)').should('have.text', 'Grand Total')
