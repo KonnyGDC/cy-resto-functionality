@@ -243,7 +243,7 @@ describe("Void Transactions ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T16_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click().wait(2000);
@@ -323,7 +323,7 @@ describe("Void Transactions ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T17_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click().wait(2000);
@@ -389,7 +389,7 @@ describe("Void Transactions ", () => {
       "0.00"
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T18_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", "53.57");
 
     cy.contains("Payment").click().wait(2000);
@@ -628,7 +628,7 @@ describe("Void Transactions ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T21_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();
@@ -710,7 +710,7 @@ describe("Void Transactions ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T22_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();

@@ -54,20 +54,22 @@ describe("Transaction 4", () => {
       const GT = data[3].total
       const total1 = GT.toFixed(2)
 
-      cy.get(".bg-black > :nth-child(1) > :nth-child(2)").should(
-        "have.text",
-        ST +".00"
-      );
-      cy.get(".bg-black > :nth-child(2) > :nth-child(2)").should(
+             
+      cy.get('.p-2 > :nth-child(2) > :nth-child(2)').should("have.text", ST + ".00");
+
+      //cy.get(".bg-black > :nth-child(2) > :nth-child(2)").should("have.text",Discount1);
+      cy.get('.p-2 > :nth-child(3) > :nth-child(2)').should(
         "have.text",
         Discount1
       );
-      cy.get(".bg-black > :nth-child(3) > :nth-child(2)").should(
-        "have.text",
-        LVA1
-      );
-      cy.get(":nth-child(4) > :nth-child(2)").should("have.text", ServiceCharge1);
-      cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      //cy.get(".bg-black > :nth-child(3) > :nth-child(2)").should( "have.text",LVA1 );
+      cy.get(':nth-child(4) > :nth-child(2)').should( "have.text",LVA1 );
+
+       cy.get(':nth-child(5) > :nth-child(2)').should("have.text", ServiceCharge1);
+
+      //  cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
+      
       cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
   
       cy.contains("Payment").click();

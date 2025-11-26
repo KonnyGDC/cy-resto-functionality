@@ -1,6 +1,6 @@
 [
   {
-    "subtotal": 76,
+    "subtotal": 76, //1 DONE
     "discount": 0,
     "lessVatAdj": 0,
     "serviceCharge": 6.78571428571428,
@@ -8,7 +8,7 @@
     "total": 82.7857142857143
   },
   {
-    "subtotal": 204,
+    "subtotal": 204, //2 DONE
     "discount": 20.4,
     "lessVatAdj": 0,
     "serviceCharge": 18.2142857142857,
@@ -16,15 +16,15 @@
     "total": 201.814285714286
   },
   {
-    "subtotal": 210,
+    "subtotal": 210, //3 DONE
     "discount": 42,
     "lessVatAdj": 0,
-    "serviceCharge": 18.76,
+    "serviceCharge": 18.761,
     "serviceChargeDiscount": 0,
     "total": 186.76
   },
   {
-    "subtotal": 87,
+    "subtotal": 87, //4 DONE
     "discount": 15.5357142857143,
     "lessVatAdj": 9.32142857142857,
     "serviceCharge": 7.76,
@@ -32,7 +32,7 @@
     "total": 68.35
   },
   {
-    "subtotal": 222,
+    "subtotal": 222, //5 DONE
     "discount": 39.65,
     "lessVatAdj": 23.78,
     "serviceCharge": 19.8214285714286,
@@ -40,7 +40,7 @@
     "total": 174.428571428571
   },
   {
-    "subtotal": 96,
+    "subtotal": 96, //6 DONE
     "discount": 17.1428571428571,
     "lessVatAdj": 0,
     "serviceCharge": 8.57142857142857,
@@ -48,7 +48,7 @@
     "total": 85.72
   },
   {
-    "subtotal": 109,
+    "subtotal": 109, // 7 DONE
     "discount": 21.8,
     "lessVatAdj": 0,
     "serviceCharge": 9.73214285714286,
@@ -56,7 +56,7 @@
     "total": 96.9321428571429
   },
   {
-    "subtotal": 150,
+    "subtotal": 150, //8 DONE
     "discount": 0,
     "lessVatAdj": 16.0714285714286,
     "serviceCharge": 13.3928571428571,
@@ -64,7 +64,7 @@
     "total": 147.321428571429
   },
   {
-    "subtotal": 599,
+    "subtotal": 599, //9 DONE
     "discount": 17.8571428571429,
     "lessVatAdj": 10.7142857142857,
     "serviceCharge": 53.4821428571429,
@@ -72,7 +72,7 @@
     "total": 622.12
   },
   {
-    "subtotal": 799,
+    "subtotal": 799, //10
     "discount": 35.7142857142857,
     "lessVatAdj": 21.4285714285714,
     "serviceCharge": 71.3392857142857,
@@ -80,7 +80,7 @@
     "total": 809.63
   },
   {
-    "subtotal": 399,
+    "subtotal": 399, //11
     "discount": 71.25,
     "lessVatAdj": 42.75,
     "serviceCharge": 35.62,
@@ -88,7 +88,7 @@
     "total": 313.5
   },
   {
-    "subtotal": 499,
+    "subtotal": 499, //12
     "discount": 89.1071428571428,
     "lessVatAdj": 53.4642857142857,
     "serviceCharge": 44.5535714285714,
@@ -96,7 +96,7 @@
     "total": 392.0714285714286
   },
   {
-    "subtotal": 300,
+    "subtotal": 300, //13 DONE
     "discount": 0,
     "lessVatAdj": 0,
     "serviceCharge": 26.78,
@@ -104,7 +104,7 @@
     "total": 326.78
   },
   {
-    "subtotal": 170,
+    "subtotal": 170, //14 DONE
     "discount": 17,
     "lessVatAdj": 0,
     "serviceCharge": 15.17,
@@ -112,7 +112,7 @@
     "total": 168.17
   },
   {
-    "subtotal": 42,
+    "subtotal": 42, //15 DONE
     "discount": 8.4,
     "lessVatAdj": 0,
     "serviceCharge": 3.75,
@@ -120,7 +120,7 @@
     "total": 37.35
   },
   {
-    "subtotal": 320,
+    "subtotal": 320, //16 DONE
     "discount": 57.1428571428571,
     "lessVatAdj": 34.2857142857143,
     "serviceCharge": 28.5714285714286,
@@ -128,7 +128,7 @@
     "total": 251.42857142857144
   },
   {
-    "subtotal": 30,
+    "subtotal": 30,//17 DONE
     "discount": 5.35714285714286,
     "lessVatAdj": 3.21428571428571,
     "serviceCharge": 2.67857142857143,
@@ -136,7 +136,7 @@
     "total": 23.571428571428577
   },
   {
-    "subtotal": 60,
+    "subtotal": 60,//18 DONE
     "discount": 10.7142857142857,
     "lessVatAdj": 0,
     "serviceCharge": 5.35714285714286,
@@ -144,7 +144,7 @@
     "total": 53.58
   },
   {
-    "subtotal": 49,
+    "subtotal": 49,//19 DONE
     "discount": 9.8,
     "lessVatAdj": 0,
     "serviceCharge": 4.37,
@@ -152,7 +152,7 @@
     "total": 43.57
   },
   {
-    "subtotal": 50,
+    "subtotal": 50,//20 DONE
     "discount": 0,
     "lessVatAdj": 5.35714285714286,
     "serviceCharge": 4.46428571428571,
@@ -160,7 +160,7 @@
     "total": 49.10
   },
   {
-    "subtotal": 599,
+    "subtotal": 599, //21 DONE
     "discount": 17.8571428571429,
     "lessVatAdj": 10.7142857142857,
     "serviceCharge": 53.4821428571429,
@@ -168,7 +168,7 @@
     "total": 622.12
   },
   {
-    "subtotal": 799,
+    "subtotal": 799, //22 DONE
     "discount": 35.7142857142857,
     "lessVatAdj": 21.4285714285714,
     "serviceCharge": 71.3392857142857,
@@ -176,7 +176,7 @@
     "total": 809.625
   },
   {
-    "subtotal": 105,
+    "subtotal": 105, //23
     "discount": 0,
     "lessVatAdj": 0,
     "serviceCharge": 9.37,
@@ -184,7 +184,7 @@
     "total": 114.37
   },
   {
-    "subtotal": 99,
+    "subtotal": 99, //24
     "discount": 9.9,
     "lessVatAdj": 0,
     "serviceCharge": 8.839285714285714,
@@ -262,5 +262,261 @@
     "serviceCharge": 2.85714285714286,
     "serviceChargeDiscount": 0,
     "total": 34.8571428571429
+  }, 
+  { 
+    "subtotal": 100, 
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge": 8.928571428571429,
+    "serviceChargeDiscount": 0,
+    "total": 108.93
+  },
+  {
+    "subtotal": 200,
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge": 17.85714285714286,
+    "serviceChargeDiscount": 0,
+    "total": 217.86
+  },
+  {
+    "subtotal": 260,
+    "discount": 52,
+    "lessVatAdj": 0,
+    "serviceCharge": 23.21428571428571,
+    "serviceChargeDiscount": 0,
+    "total": 231.22
+  },
+  {
+    "subtotal": 185,
+    "discount": 33.03571428571429,
+    "lessVatAdj": 19.82142857142857,
+    "serviceCharge": 16.51785714285714,
+    "serviceChargeDiscount": 3.30,
+    "total": 145.37
+  },
+  {
+    "subtotal": 190,
+    "discount": 33.92857142857143,
+    "lessVatAdj": 20.35714285714286,
+    "serviceCharge": 16.96428571428571,
+    "serviceChargeDiscount": 3.30,
+    "total": 149.29
+  },
+  {
+    "subtotal": 95,
+    "discount": 16.96428571428571,
+    "lessVatAdj": 0,
+    "serviceCharge": 8.482142857142857,
+    "serviceChargeDiscount": 1.71428571428571,
+    "total": 84.82
+  },
+  {
+    "subtotal": 80,
+    "discount": 16,
+    "lessVatAdj": 0,
+    "serviceCharge": 7.142857142857143,
+    "serviceChargeDiscount": 0,
+    "total": 71.14
+  },
+  {
+    "subtotal": 100,
+    "discount": 0,
+    "lessVatAdj": 10.71428571428571,
+    "serviceCharge": 8.928571428571429,
+    "serviceChargeDiscount": 0,
+    "total": 98.21428571428572
+  },
+  {
+    "subtotal": 100,
+    "discount": 17.8571428571429,
+    "lessVatAdj": 10.71428571428571,
+    "serviceCharge":8.928571428571429,
+    "serviceChargeDiscount": 1.78571428571429,
+    "total": 78.57285714285710
+  },
+  {
+    "subtotal": 200,
+    "discount": 35.71428571428571,
+    "lessVatAdj": 21.42857142857143,
+    "serviceCharge":17.85714285714286,
+    "serviceChargeDiscount": 3.571428571428571,
+    "total": 157.15
+  },
+  {
+    "subtotal": 220,
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge":19.64285714285714,
+    "serviceChargeDiscount": 0,
+    "total": 239.64
+  },
+  {
+    "subtotal": 200,
+    "discount": 20,
+    "lessVatAdj": 0,
+    "serviceCharge":17.86,
+    "serviceChargeDiscount": 0,
+    "total": 197.86
+  },
+  {
+    "subtotal": 100,
+    "discount": 22,
+    "lessVatAdj": 0,
+    "serviceCharge":9.82,
+    "serviceChargeDiscount": 0,
+    "total": 97.82
+  },
+  {
+    "subtotal": 105,
+    "discount": 18.75,
+    "lessVatAdj": 11.25,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 1.87,
+    "total": 97.82
+  },
+  {
+    "subtotal": 105,
+    "discount": 18.75,
+    "lessVatAdj": 11.25,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 1.87,
+    "total": 82.50
+  },
+  {
+    "subtotal": 105,
+    "discount": 18.75,
+    "lessVatAdj": 11.25,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 1.87,
+    "total": 82.50
+  },
+  {
+    "subtotal": 105,
+    "discount": 18.75,
+    "lessVatAdj": 11.25,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 1.87,
+    "total": 93.75
+  },
+  {
+    "subtotal": 105,
+    "discount": 21,
+    "lessVatAdj": 0,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 0,
+    "total": 93.37
+  },
+  {
+    "subtotal": 105,
+    "discount": 0,
+    "lessVatAdj": 11.25,
+    "serviceCharge":9.37,
+    "serviceChargeDiscount": 1.87,
+    "total": 103.12
+  },
+  {
+    "subtotal": 100,
+    "discount": 17.86,
+    "lessVatAdj": 10.71,
+    "serviceCharge":8.93,
+    "serviceChargeDiscount": 1.79,
+    "total": 78.57
+  },
+  {
+    "subtotal": 115,
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge":10.27,
+    "serviceChargeDiscount": 0,
+    "total": 125.27
+  },
+  {
+    "subtotal": 120,
+    "discount": 12,
+    "lessVatAdj": 0,
+    "serviceCharge":10.71,
+    "serviceChargeDiscount": 0,
+    "total": 118.71
+  },
+  {
+    "subtotal": 90,
+    "discount": 18,
+    "lessVatAdj": 0,
+    "serviceCharge":8.04,
+    "serviceChargeDiscount": 0,
+    "total": 80.04
+  },
+  {
+    "subtotal": 90,
+    "discount": 18,
+    "lessVatAdj": 0,
+    "serviceCharge":8.04,
+    "serviceChargeDiscount": 0,
+    "total": 80.04
+  },
+  {
+    "subtotal": 100,
+    "discount": 17.86,
+    "lessVatAdj": 10.71,
+    "serviceCharge":8.93,
+    "serviceChargeDiscount": 1.79,
+    "total": 78.57
+  },
+  {
+    "subtotal": 100,
+    "discount": 17.86,
+    "lessVatAdj": 10.71,
+    "serviceCharge":8.93,
+    "serviceChargeDiscount": 1.79,
+    "total": 78.57
+  },
+  {
+    "subtotal": 100,
+    "discount": 17.86,
+    "lessVatAdj": 0,
+    "serviceCharge":8.93,
+    "serviceChargeDiscount": 1.79,
+    "total": 89.28
+  },
+  {
+    "subtotal": 100,
+    "discount": 20,
+    "lessVatAdj": 0,
+    "serviceCharge":8.93,
+    "serviceChargeDiscount": 0,
+    "total": 88.93
+  },
+  {
+    "subtotal": 80,
+    "discount": 0,
+    "lessVatAdj": 8.57,
+    "serviceCharge":7.14,
+    "serviceChargeDiscount": 0,
+    "total": 78.57
+  },
+  {
+    "subtotal": 200,
+    "discount": 17.86,
+    "lessVatAdj": 10.71,
+    "serviceCharge":17.86,
+    "serviceChargeDiscount": 1.79,
+    "total": 187.50
+  },
+  {
+    "subtotal": 0,
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge": 0,
+    "serviceChargeDiscount": 0,
+    "total": 0
+  },
+  {
+    "subtotal": 90,
+    "discount": 0,
+    "lessVatAdj": 0,
+    "serviceCharge": 8.04,
+    "serviceChargeDiscount": 0,
+    "total": 98.04
   }
 ]

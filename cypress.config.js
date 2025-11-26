@@ -1,19 +1,19 @@
 // cypress.config.js
-
+ 
 require("dotenv").config(); // Load environment variables from .env file
-
+ 
 const { defineConfig } = require("cypress");
 const mysql = require("mysql");
 const fs = require("fs");
 const path = require("path");
 const moment = require("moment");
 const { exec } = require("child_process");
-
+ 
 module.exports = defineConfig({
   env: {
     userCode: "lstv",
     userPassword: "lstventures",
-
+ 
     db: {
       host: process.env.DB_HOST,
       user: process.env.DB_USER,
@@ -21,12 +21,21 @@ module.exports = defineConfig({
       database: process.env.DB_NAME,
     },
   },
-
+ 
   redirectionLimit: 1000,
+ 
+  // experimentalMemoryManagement: true,
+ 
+  // defaultCommandTimeout: 4000,
+ 
+  // pageLoadTimeout: 100000,
+ 
   watchForFileChanges: false,
+ 
   hideXHRInCommandLog: true,
+ 
   video: false,
-
+ 
   reporter: "cypress-mochawesome-reporter",
   reporterOptions: {
     reportDir: "cypress/reports",
@@ -35,40 +44,33 @@ module.exports = defineConfig({
     reportFilename: `[status]-[name]-${moment().format("YYYY-MM-DD")}-report`,
     embeddedScreenshots: false,
     inlineAssets: true,
-    saveJson: true,
+    overwrite: true,
     json: true,
     html: true,
-    overwrite: false,
-    quiet: false,
-    screenshotOnRunFailure: true,
+    debug: false,
+    quiet: true,
+    videoOnFailOnly: true,
+    code: false,
+    saveAllAttempts: false,
+    screenshotOnRunFailure: false,
   },
-
+ 
   e2e: {
     baseUrl: "http://localhost:5173/#/pages",
     experimentalStudio: true,
     testIsolation: false,
     experimentalRunAllSpecs: true,
     viewportWidth: 1280,
-    viewportWidth: 1280,
     viewportHeight: 720,
-    
-    viewportHeight: 720,
-    chromeWebSecurity: false,
-    defaultCommandTimeout: 10000,
-    execTimeout: 60000,
-    pageLoadTimeout: 60000,
-    requestTimeout: 60000,
-    responseTimeout: 60000,
-    taskTimeout: 60000,
-
+    // implement node event listeners here
     setupNodeEvents(on, config) {
       // config.specPattern = [
       //   'cypress/e2e/tests/master',
       //   'cypress/e2e/tests/chashiering',
       //   'cypress/e2e/tests/ordering',
       // ]
-
-      config.specPattern = [
+ 
+      /*    config.specPattern = [
         "cypress/e2e/tests/master/01-master-item-class.spec.cy.js",
         "cypress/e2e/tests/master/02-master-item-subclass.spec.cy.js",
         "cypress/e2e/tests/master/03-master-memc.spec.cy.js",
@@ -87,11 +89,11 @@ module.exports = defineConfig({
         "cypress/e2e/tests/master/16-master-other-charges.spec.cy.js",
         "cypress/e2e/tests/master/17-master-system.parameter.spec.cy.js",
         // 'cypress/e2e/tests/master/18-master-cash-in-out-reason.spec.cy.js',
-
+ 
         "cypress/e2e/tests/cashiering/cashiering-cashfund.spec.cy.js",
         "cypress/e2e/tests/cashiering/cashiering-cash-in.spec.cy.js",
         "cypress/e2e/tests/cashiering/cashiering-cash-out.spec.cy.js",
-
+ 
         "cypress/e2e/tests/ordering/01-ordering.spec.cy.js",
         "cypress/e2e/tests/ordering/01.2-ordering.spec.cy.js",
         "cypress/e2e/tests/ordering/02-ordering-negative.spec.cy.js",
@@ -129,29 +131,29 @@ module.exports = defineConfig({
         "cypress/e2e/tests/ordering/34-transaction.spec.cy.js",
         "cypress/e2e/tests/ordering/35-transaction.spec.cy.js",
         "cypress/e2e/tests/ordering/36-transaction.spec.cy.js",
-
+ 
         "cypress/e2e/tests/cashiering/cashiering-cash-declaration.spec.cy.js",
-      ];
-
+      ]; */
+ 
       require("cypress-mochawesome-reporter/plugin")(on);
-
+ 
       on("before:browser:launch", (browser = {}, launchOptions) => {
         console.log(launchOptions.args);
-
+ 
         if (browser.name == "chrome") {
           launchOptions.args.push(["--no-sandbox", "--disable-gpu"]);
         }
-
+ 
         return launchOptions;
       });
-
+ 
       // Define the "queryDb" task9
       on("task", {
         queryDb: (query) => {
           return queryTestDb(query, config);
         },
       });
-
+ 
       // verify downloded file
       on("task", {
         verifyDownloads: (downloadsPath) => {
@@ -163,7 +165,7 @@ module.exports = defineConfig({
           }
         },
       });
-
+ 
       // delete files in download
       on("task", {
         clearDownloads() {
@@ -184,7 +186,7 @@ module.exports = defineConfig({
           }
         },
       });
-
+ 
       // exec
       on("task", {
         async execute(command) {
@@ -207,10 +209,10 @@ module.exports = defineConfig({
           });
         },
       });
-
+ 
       return config; // Return the updated configuration
     },
-
+ 
     chromeWebSecurity: false,
     numTestsKeptInMemory: 0,
     defaultCommandTimeout: 10000,
@@ -221,17 +223,17 @@ module.exports = defineConfig({
     taskTimeout: 60000,
   },
 });
-
+ 
 // Database query function
 function queryTestDb(query, config) {
   const connection = mysql.createConnection(config.env.db); // Ensure this matches your structure
-
+ 
   return new Promise((resolve, reject) => {
     connection.connect();
-
+ 
     connection.query(query, (error, results) => {
       connection.end();
-
+ 
       if (error) {
         reject(error);
       } else {

@@ -53,5 +53,23 @@
     "onlySearchVal": false,
     "onlyDelete": false,
     "onlySearchInval": false
+  },
+  {
+    "itemClass": "Tea",
+    "onlySearchVal": true,
+    "onlyDelete": false,
+    "onlySearchInval": false
+  },
+  {
+    "itemClass": "Add Ons",
+    "onlySearchVal": true,
+    "onlyDelete": false,
+    "onlySearchInval": false
+  },
+  {
+    "itemClass": "Del Add Ons",
+    "onlySearchVal": true,
+    "onlyDelete": false,
+    "onlySearchInval": false
   }
 ]

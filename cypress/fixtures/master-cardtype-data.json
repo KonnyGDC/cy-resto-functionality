@@ -43,6 +43,18 @@
     "onlySearchInval": false
   },
   {
+    "cardType": "Master Card",
+    "onlyDelete": false,
+    "onlySearchVal": false,
+    "onlySearchInval": false
+  },
+    {
+    "cardType": "Visa",
+    "onlyDelete": false,
+    "onlySearchVal": false,
+    "onlySearchInval": false
+  },
+  {
     "cardType": "null",
     "onlyDelete": false,
     "onlySearchVal": false,

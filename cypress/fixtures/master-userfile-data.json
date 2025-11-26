@@ -1,0 +1,93 @@
+[
+  {
+    "userRole" : "Supervisor" ,
+    "userCode": "Sir George",
+    "userName": "Sir George",
+    "passWord": "12356",
+    "rePassWord": "12356",
+    "editUserCode": "GCE",
+    "onlySearchVal": true,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "Supervisor" ,
+    "userCode": "Kgdc",
+    "userName": "kgdc",
+    "passWord": "12356",
+    "rePassWord": "12356",
+    "onlySearchVal": true,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "Supervisor" ,
+    "userCode": "Area Manager",
+    "userName": "AM",
+    "passWord": "654321",
+    "rePassWord": "654321",
+    "onlySearchVal": false,
+    "onlySearchInval": true,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "Supervisor" ,
+    "userCode": "Branch Supervisor",
+    "userName": "BS",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "User" ,
+    "userCode": "Cashier",
+    "userName": "cash1",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": true
+  },
+  {
+    "userRole" : "User" , 
+    "userCode": "null",
+    "userName": "cash2",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "User" ,
+    "userCode": "% & ( ) / - .",
+    "userName": "cash3",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "User" ,
+    "userCode": "© ™ ® à á â ñ ä ¢ £ ¥ € ! @ # $ ^ * _ + = < > ? ` ~ \" | \\ [ ] ; :",
+    "userName": "cash4",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
+    "userRole" : "User" ,
+    "userCode": "This is a very long string that exceeds the maximum allowed length.",
+    "userName": "cash5",
+    "passWord": "123",
+    "rePassWord": "123",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  }
+]

@@ -76,7 +76,7 @@ describe("Transaction 1", () => {
     it("1 Pax with Regular Transaction and Service Charge", () => {
       cy.get(':nth-child(3) > .sc-blHHSb').click().wait(2000).wait(2000);
       cy.get(".px-8").should("have.text", "Add new transaction").wait(2000);
-      cy.get("#postypcde").select("Dine-In").wait(2000);
+      cy.get("#postypcde").select("Dine-In").wait(5000);
       cy.get("#warcde").select("Jollibee 1").wait(2000);
       cy.contains("Proceed").click();
       cy.url({ timeout: 10000 }).should("contain", "/pages/ordering").wait(2000);
@@ -92,14 +92,18 @@ describe("Transaction 1", () => {
             const total = data[0].total
             const total1 = total.toFixed(2)
 
-        cy.get('.bg-black > :nth-child(1) > :nth-child(2)').should("have.text", ST + ".00");
-        cy.get(":nth-child(4) > :nth-child(2)").should("have.text", ServiceCharge1);
+        // cy.get('.p-2 > :nth-child(2) > :nth-child(2)').should("have.text", ST + ".00");
+        cy.get('.p-2 > :nth-child(2) > :nth-child(2)').should("have.text", ST + ".00");
+        // cy.get(':nth-child(5) > :nth-child(2)').should("have.text", ServiceCharge1);
+        cy.get(':nth-child(5) > :nth-child(2)').should("have.text", ServiceCharge1);
         cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
+
 
       })
   
-      cy.get(":nth-child(13) > .bg-green-100").click();
-      cy.get(".px-8").should("have.text", "Payment");
+       //cy.get(':nth-child(13) > #ob-div').click();
+      cy.get(':nth-child(13) > #ob-div').click();
+      //cy.get(".px-8").should("have.text", "Payment");
       cy.get(".overflow-hidden > span").should("have.text", "₱82.79");
       cy.contains("CASH").click();
 

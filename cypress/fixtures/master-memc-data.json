@@ -85,5 +85,19 @@
     "onlyDelete": false,
     "onlySearchVal": false,
     "onlySearchInval": false
+  },
+  {
+    "memc": "MEMC 100 (Caramel Milk Tea-Med)",
+    "value": 100,
+    "onlyDelete": false,
+    "onlySearchVal": false,
+    "onlySearchInval": false
+  },
+  {
+    "memc": "MEMC 100 (Coffee Jelly Milk Tea-Med)",
+    "value": 100,
+    "onlyDelete": false,
+    "onlySearchVal": false,
+    "onlySearchInval": false
   }
 ]

@@ -151,8 +151,30 @@ describe('Price List', () => {
                         cy.checkLabelCaption('.Toastify__toast-body', '15.1', 'Upon Clicking the "Save" button:', 'Duplicate entry! Kindly check your inputs', assertionResults, failureMessages) 
 
                     } 
+
+                    else if (data[key].pricelist === "MILKTEA - INHOUSE") {
+
+                        cy.wait(8000)
+
+                        cy.get('#prcdsc').clear().type(data[key].pricelist)
+
+                        cy.get('#postypcde').select(data[key].ordertype)
+
+                        // cy.checkValue('#prcdsc', '0', 'After encoding data', data[key].pricelist, assertionResults, failureMessages)
+
+                        cy.get('#button-form-2').click()
+
+                        cy.wait(2000)
+
+                        cy.checkLabelCaption('.Toastify__toast-body', '11.1', 'Upon Clicking the "Save" button:', 'Successfully saved.', assertionResults, failureMessages) 
+
+                        cy.checkElementVisibility('.shadow-lg', '11.2.1', 'Upon clicking the "Save" button:', 'The "Add Price List" modal window was not visible or active.', assertionResults, failureMessages)
+
+                        // 11.2.2 Check if the "Description" textbox object is cleared or blank.
+
+                    }
                     
-                    else if (data[key].pricelist === "Jollibee 6") {
+                    else if (data[key].pricelist === "MILKTEA - FOOD PANDA") {
 
                         cy.wait(8000)
 

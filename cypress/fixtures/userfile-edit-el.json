@@ -1,0 +1,44 @@
+[
+  {
+    "sel": "#button-form-2",
+    "assertion": "contain.text",
+    "expectedText": "Save",
+    "customErrorMsg": "Save button should contain text \"Save\" instead of \"Update Data\""
+  },
+  {
+    "sel": "#button-form-1",
+    "assertion": "contain.text",
+    "expectedText": "Cancel",
+    "customErrorMsg": "Cancel button should contain text \"Cancel\" instead of \"update Data\""
+  },
+   {
+    "sel": "#usrtyp",
+    "assertion": "be.enabled",
+    "customErrorMsg": "Should be enabled to allow user to select data."
+  },
+  {
+    "sel": "#usrcde",
+    "assertion": "be.enabled",
+    "customErrorMsg": "Should be enabled to allow user to edit data.."
+  },
+  {
+    "sel": "#usrname",
+    "assertion": "be.enabled",
+    "customErrorMsg": "Should be enabled to allow user to edit data.."
+  },
+  {
+    "sel": "#email",
+    "assertion": "be.enabled",
+    "customErrorMsg": "Should be enabled to allow user to edit data.."
+  },
+  {
+    "sel": "#button-form-2",
+    "assertion": "be.enabled",
+    "customErrorMsg": "\"Update Data\" button Should be enabled and clickable"
+  },
+  {
+    "sel": "#button-form-1",
+    "assertion": "be.enabled",
+    "customErrorMsg": "\"Cancel\" button Should be enabled and clickable"
+  }
+]

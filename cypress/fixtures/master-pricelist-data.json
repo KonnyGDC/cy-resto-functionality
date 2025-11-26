@@ -43,6 +43,22 @@
     "__EMPTY_3": "                   "
   },
   {
+    "pricelist": "MILKTEA - INHOUSE",
+    "ordertype": ["Dine-In","Takeout"],
+    "tableData": true,
+    "onlyDelete": false,
+    "onlySearchVal": true,
+    "onlySearchInval": false
+  },
+  {
+    "pricelist": "MILKTEA - FOOD PANDA",
+    "ordertype": "Food Panda Delivery",
+    "tableData": true,
+    "onlyDelete": false,
+    "onlySearchVal": false,
+    "onlySearchInval": false
+  },
+  {
     "pricelist": "% & ( ) / - .",
     "ordertype": "Takeout",
     "tableData": false,

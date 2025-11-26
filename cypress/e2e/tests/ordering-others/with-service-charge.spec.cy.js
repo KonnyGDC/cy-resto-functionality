@@ -129,7 +129,7 @@ describe("With Service Charge ", () => {
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T1_SCharge);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", GT);
 
-    cy.get(":nth-child(13) > .bg-green-100").click();
+    cy.get(':nth-child(13) > #ob-div').click();
     cy.get(".px-8").should("have.text", "Payment");
     cy.get(".overflow-hidden > span").should("have.text", "₱82.79");
     cy.contains("CASH").click();
@@ -191,7 +191,7 @@ describe("With Service Charge ", () => {
     );
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total);
 
-    cy.get(":nth-child(13) > .bg-green-100").click();
+    cy.get(':nth-child(13) > #ob-div').click();
     cy.contains("CASH").click();
     cy.get("#customerName").click().type("Debong");
     cy.get("#button-form-2").click();
@@ -317,7 +317,7 @@ describe("With Service Charge ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T4_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();
@@ -412,7 +412,7 @@ describe("With Service Charge ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T5_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();
@@ -506,7 +506,7 @@ describe("With Service Charge ", () => {
       "0.00"
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T6_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", "85.71");
 
     cy.contains("Payment").click();
@@ -763,7 +763,7 @@ describe("With Service Charge ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T9_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();
@@ -854,7 +854,7 @@ describe("With Service Charge ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T10_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();
@@ -1041,7 +1041,7 @@ describe("With Service Charge ", () => {
       LVA1
     );
     cy.get(":nth-child(4) > :nth-child(2)").should("have.text", T12_SCharge);
-    cy.get(":nth-child(5) > :nth-child(2)").should("have.text", SCharge_dsc1);
+      cy.get(':nth-child(6) > :nth-child(2)').should("have.text", SCharge_dsc1);
     cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
 
     cy.contains("Payment").click();

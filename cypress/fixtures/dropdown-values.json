@@ -2,7 +2,10 @@
     "itemclass": [
         "Beverages",
         "Dessert",
-        "Food"
+        "Food",
+        "Tea",
+        "Add Ons",
+        "Del Add Ons"
     ],
     "itemSubclass": [
         "Snacks",
@@ -16,7 +19,11 @@
         "Pies",
         "Ice Cream",
         "Sides",
-        "Family Super Meals"
+        "Family Super Meals",
+        "MILK TEA MED",
+        "MILK TEA LRG",
+        "Add Ons",
+        "Del Add Ons"
     ],
     "food": [
         "Snacks",
@@ -35,6 +42,16 @@
     "dessert": [
         "Pies",
         "Ice Cream"
+    ],
+    "tea": [
+        "MILK TEA MED",
+        "MILK TEA LRG"
+    ],
+    "addOns": [
+        "Add Ons"
+    ],
+    "delAddOns": [
+        "Del Add Ons"
     ],
     "orderType": [
         "DINEIN",
@@ -57,5 +74,9 @@
     "cashIOReason": [
         "CASH IN",
         "CASH OUT"
+    ],
+    "userRole": [
+        "Supervisor",
+        "User"
     ]
 }

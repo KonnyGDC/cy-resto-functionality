@@ -203,5 +203,33 @@
     "onlySearchVal": false,
     "onlyDelete": false,
     "onlySearchInval": false
+  },
+  {
+    "itemSubclass": "MILK TEA MED",
+    "itemClass": "Tea",
+    "onlySearchVal": false,
+    "onlyDelete": false,
+    "onlySearchInval": false
+  },
+  {
+    "itemSubclass": "MILK TEA LRG",
+    "itemClass": "Tea",
+    "onlySearchVal": false,
+    "onlyDelete": false,
+    "onlySearchInval": false
+  },
+  {
+    "itemSubclass": "Add Ons",
+    "itemClass": "Add Ons",
+    "onlySearchVal": false,
+    "onlyDelete": false,
+    "onlySearchInval": false
+  },
+  {
+    "itemSubclass": "Del Add Ons",
+    "itemClass": "Del Add Ons",
+    "onlySearchVal": false,
+    "onlyDelete": false,
+    "onlySearchInval": false
   }
 ]

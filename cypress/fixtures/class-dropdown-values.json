@@ -7,5 +7,14 @@
   },
   {
     "classDropdownValues": "Dessert"
+  },
+  {
+    "classDropdownValues": "Tea"
+  },
+  {
+    "classDropdownValues": "Add Ons"
+  },
+  {
+    "classDropdownValues": "Del Add Ons"
   }
 ]

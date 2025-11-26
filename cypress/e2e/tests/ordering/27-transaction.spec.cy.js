@@ -39,10 +39,7 @@ describe("Transaction 25", () => {
       const GT = data[24].total
       const total1 = GT.toFixed(2)
 
-      cy.get(".bg-black > :nth-child(1) > :nth-child(2)").should(
-        "have.text",
-        ST +".00"
-      );
+             cy.get('.p-2 > :nth-child(2) > :nth-child(2)').should("have.text", ST + ".00");
       cy.get(".bg-black > :nth-child(2) > :nth-child(2)").should(
         "have.text",
         Discount1
@@ -52,7 +49,7 @@ describe("Transaction 25", () => {
         LVA1
       );
 
-      cy.get(":nth-child(4) > :nth-child(2)").should("have.text", ServiceCharge1);
+       cy.get(':nth-child(5) > :nth-child(2)').should("have.text", ServiceCharge1);
       cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
     
     })

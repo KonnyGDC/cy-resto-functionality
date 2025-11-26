@@ -45,27 +45,38 @@ Cypress.Commands.add("queryDatabase", (query) => {
 Cypress.Commands.add("login", (userCode, userPassword) => {
   cy.session([userCode, userPassword], () => {
     // cy.visit(Cypress.config('baseUrl'), 5000)
-    cy.visit("/login");
-    cy.get(".me-2").should("have.text", "Operation Setup");
-    cy.wait(1000);
-    cy.get("#timestart").click().type("06:00:00");
-    cy.wait(1000);
-    cy.get("#timeend").click().type("23:00:00");
-    cy.wait(1000);
-    cy.get("#button-form-2").click();
-    cy.wait(4000);
-    cy.contains("Update").realMouseDown().realClick();
-    cy.wait(4000);
+   cy.visit("/login");
     cy.get("#usrcde").should("be.enabled");
     cy.get("#usrcde").clear();
-    cy.get("#usrcde").realType(userCode);
+    cy.get("#usrcde").type("LSTV");
     cy.get("#usrpwd").should("be.enabled");
     cy.get("#usrpwd").clear();
-    cy.get("#usrpwd").realType(userPassword);
-    cy.wait(2000);
+    cy.get("#usrpwd").type("lstventures");
+    cy.get('.mt-8 > #login-btn-styled').click()
+
+    cy.get("#modal-h1").should("have.text", "Server Setup").wait(3000) //
+    cy.get('#port').click().clear().type("8080"); 
+    cy.get('#setup-form-btn').click();
+    cy.wait(4000);
+     cy.get("#usrcde").clear();
+    cy.get("#usrcde").type("DBCONFIG");
+    cy.get("#usrpwd").should("be.enabled");
+    cy.get("#usrpwd").clear();
+    cy.get("#usrpwd").type("Lstv@2022");
+    cy.get('.mt-8 > #login-btn-styled').click()
+    cy.contains("Update Structure").click();
+    cy.wait(4000);
+    cy.get('#chk-all-tbl').click();
+    cy.get('#single-button-form-button').click();
+    cy.wait(50000);
+
+    cy.get("#usrcde").should("be.enabled").clear().type(userCode);
+    cy.get("#usrpwd").should("be.enabled").clear().type(userPassword);
+    cy.get('.mt-8 > #login-btn-styled').click();
+    cy.wait(4000);
     //cy.get('.mt-8 > .sc-gtLWhw').should('be.enabled')
     //cy.get('.mt-8 > .sc-gtLWhw').click()
-    cy.get('button[form="login"]').click();
+   
     cy.wait(4000);
   });
 });

@@ -41,6 +41,10 @@
     "onlyDelete": false
   },
   {
+    "paymentType": "E-Wallet",
+    "onlyDelete": false
+  },
+  {
     "paymentType": "null",
     "onlyDelete": false
   },

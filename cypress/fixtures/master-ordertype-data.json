@@ -37,6 +37,13 @@
     "onlyDelete": false
   },
   {
+    "dineType": "Food Panda Delivery",
+    "orderType": "TAKEOUT",
+    "onlySearchVal": false,
+    "onlySearchInval": false,
+    "onlyDelete": false
+  },
+  {
     "dineType": "null",
     "orderType": "DINEIN",
     "onlySearchVal": false,

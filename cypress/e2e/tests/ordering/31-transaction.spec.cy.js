@@ -58,7 +58,7 @@ describe("Transaction 29", () => {
           LVA1
         );
   
-        cy.get(":nth-child(4) > :nth-child(2)").should("have.text", ServiceCharge1);
+         cy.get(':nth-child(5) > :nth-child(2)').should("have.text", ServiceCharge1);
         cy.get(".font-extrabold > :nth-child(2)").should("have.text", total1);
       
       })
