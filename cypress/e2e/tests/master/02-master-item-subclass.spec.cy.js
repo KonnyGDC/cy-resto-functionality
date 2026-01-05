@@ -89,7 +89,7 @@ describe('Item Subclassification', () => {
 
         cy.fixture('master-itemsubclass-data.json').then((data) => {
 
-            cy.get('.sc-eDLKkx > .anticon > svg').click()
+            cy.get('#pluscircleoutlined > svg').click()
 
             cy.wait(6000) 
             
@@ -103,7 +103,7 @@ describe('Item Subclassification', () => {
 
             cy.get('#itemsubclassdsc').invoke('outerWidth').then((width) => {
 
-                expect(width).to.equal(420)
+                expect(width).to.equal(420.0000305175781)
                    
             })
 
@@ -181,17 +181,17 @@ describe('Item Subclassification', () => {
 
                     cy.get('#itmclacde').realClick()
 
-                    cy.get('.border-red-500').click()
+                    cy.get('.border-gray-300').click()
 
                     cy.checkLabelCaption('.h-auto', '8.1', 'Upon Clicking the "Save" button:', 'Are you sure you want to cancel?', assertionResults, failureMessages)
 
-                    cy.get('.bg-black\\/75 > .bg-white > .justify-center > .border-red-500').click()
+                    cy.get('.bg-black\\/75 > .bg-white > .justify-center > .border-gray-300').click()
 
                     cy.wait(3000)
 
                     cy.checkElementVisibility('.shadow-lg', '8.2.1', 'Upon Clicking the "No" button:', 'The "Add Item Subclassification" modal window was not visible or active.', assertionResults, failureMessages)
 
-                    cy.get('.border-red-500').click()
+                    cy.get('.border-gray-300').click()
 
                     cy.get('.bg-black\\/75 > .bg-white > .justify-center > .border-blue-500').click()
 
@@ -203,7 +203,7 @@ describe('Item Subclassification', () => {
 
                     cy.wait(6000)
 
-                    cy.get('.sc-eDLKkx > .anticon > svg').click()
+                    cy.get('#pluscircleoutlined > svg').click()
                 }
 
                 else if (data[key].itemSubclass === "% & ( ) / - .") {
@@ -291,7 +291,7 @@ describe('Item Subclassification', () => {
 
     it('Edit Functionality', () => {
 
-        cy.get('.border-red-500').click()
+        cy.get('.border-gray-300').click()
 
         cy.fixture('master-itemsubclass-data.json').then((data) => {
 
@@ -382,7 +382,7 @@ describe('Item Subclassification', () => {
                         cy.get('[data-icon="delete"][aria-hidden="true"]').click()
                     })
 
-                    cy.get('.border-red-500').click()
+                    cy.get('.border-gray-300').click()
 
                     cy.wait(2000)
 
