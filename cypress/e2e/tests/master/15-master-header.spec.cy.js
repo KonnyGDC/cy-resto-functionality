@@ -55,10 +55,15 @@ describe('Receipt Header Set Up', () => {
 
                     cy.wait(4000)
 
+<<<<<<< HEAD
                     cy.get('#business1').clear()
                         .type(data[key].bus1)
 
                     cy.checkInputMaxLength('#business1', 50, '20.1', 'Upon Encoding in "Business Name 1" Textbox:', assertionResults, failureMessages)
+=======
+                    cy.get('#business2').clear()
+                        .type(data[key].bus2)
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
 
                     cy.get('#business2').clear()
                         .type(data[key].bus2)

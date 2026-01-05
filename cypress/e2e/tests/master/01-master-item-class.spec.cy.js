@@ -100,7 +100,11 @@ describe('Item Classification', () => {
 
         cy.fixture('master-itemclass-data.json').then((data) => {
 
+<<<<<<< HEAD
             cy.get('#pluscircleoutlined > svg').click()
+=======
+           cy.get('#add-button-icon > svg').click()
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
 
             cy.wait(4000) 
             
@@ -168,7 +172,12 @@ describe('Item Classification', () => {
 
                     cy.wait(4000)
 
+<<<<<<< HEAD
                     cy.get('#pluscircleoutlined > svg').click()
+=======
+                    // cy.get('.sc-dntaoT > .anticon > svg').click()
+                    cy.get('[aria-label="plus-circle"]').click()
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
                 }
 
                 else if (data[key].itemClass === "% & ( ) / - .") {

@@ -1,4 +1,11 @@
+<<<<<<<<< Temporary merge branch 1
+node_modules/
+cypress/downloads/
+cypress/reports/
+cypress/screenshots/
+=========
 cypress/videos/
 cypress/screenshots/
 cypress/reports/
 node_modules/
+>>>>>>>>> Temporary merge branch 2

@@ -1,13 +1,21 @@
 [
   {
     "selectorName": "Print button",
+<<<<<<< HEAD
     "sel": ":nth-child(2) > .sc-guDLey",
+=======
+    "sel": "#printer-button-button-styled",
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
     "assertion": "not.be.disabled",
     "customErrorMsg": "\"Print\" button  should be clickable"
   },
   {
     "selectorName": "Add button",
+<<<<<<< HEAD
     "sel": ".sc-eDLKkx > .anticon > svg",
+=======
+    "sel": "#add-button-icon > svg",
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
     "assertion": "not.be.disabled",
     "customErrorMsg": "\"Add\" button  should be clickable"
   },

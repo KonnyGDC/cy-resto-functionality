@@ -1,7 +1,12 @@
 {
   "devDependencies": {
+<<<<<<< HEAD
     "cypress": "^13.13.0",
     "cypress-multi-reporters": "^1.6.4",
+=======
+    "cypress": "^14.2.1",
+    "cypress-mochawesome-reporter": "^3.8.2",
+>>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
     "cypress-real-events": "^1.12.0",
     "cypress-xpath": "^2.0.1",
     "mocha": "^10.4.0",
