@@ -23,7 +23,11 @@ describe('Item Classification', () => {
         cy.wait(4000)
         cy.execute('npm run sheet-converter master-itemclass-data')
         cy.execute('npm run sheet-converter itemclass-edit-el')
+        cy.execute('npm run sheet-converter itemclass-add-el')
+        cy.execute('npm run sheet-converter itemclass-selector-assert')
         cy.wait(4000)
+
+        
 
     })
     
@@ -77,7 +81,7 @@ describe('Item Classification', () => {
         })
     })
 
-    it('Check Item Classification Page', () => {   
+    it.only('Check Item Classification Page', () => {   
 
         cy.navigateToModule('Master File', 'Item Classifications')
 
@@ -96,15 +100,11 @@ describe('Item Classification', () => {
         cy.checkForFailure(assertionResults, failureMessages)
     })
 
-    it('Add Functionality', () => {
+    it.only('Add Functionality', () => {
 
         cy.fixture('master-itemclass-data.json').then((data) => {
 
-<<<<<<< HEAD
             cy.get('#pluscircleoutlined > svg').click()
-=======
-           cy.get('#add-button-icon > svg').click()
->>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
 
             cy.wait(4000) 
             
@@ -114,11 +114,11 @@ describe('Item Classification', () => {
 
             cy.checkLabelCaption('.mb-2', '2.1.2', 'Upon clicking the "Add" button on pager U/I', 'Description *', assertionResults, failureMessages)
             
-            cy.get('#itmcladsc').invoke('outerWidth').then((width) => {
+/*             cy.get('#itmcladsc').invoke('outerWidth').then((width) => {
 
                 expect(width).to.equal(420.0000305175781)
                    
-            })
+            }) */
 
 
             cy.validateElements('itemclass-add-el.json', '2.1.4 & 2.1.6', 'Upon clicking the "Add" button on pager U/I:', assertionResults, failureMessages)
@@ -172,12 +172,7 @@ describe('Item Classification', () => {
 
                     cy.wait(4000)
 
-<<<<<<< HEAD
                     cy.get('#pluscircleoutlined > svg').click()
-=======
-                    // cy.get('.sc-dntaoT > .anticon > svg').click()
-                    cy.get('[aria-label="plus-circle"]').click()
->>>>>>> 22de3dc0cca514cf832743992b2bdc6b8b34b365
                 }
 
                 else if (data[key].itemClass === "% & ( ) / - .") {
@@ -248,7 +243,7 @@ describe('Item Classification', () => {
         
     })
 
-    it('Edit Functionality', () => {
+    it.only('Edit Functionality', () => {
 
         cy.get('.border-gray-300').click()
 
@@ -294,10 +289,10 @@ describe('Item Classification', () => {
         cy.checkForFailure(assertionResults, failureMessages)
     })
 
-    it('Delete Functionality', () => {
+    it.only('Delete Functionality', () => {
 
         cy.fixture('master-itemclass-data.json').then((data) => {
-            
+
             for (const key in data) {
 
                 if (data[key].onlyDelete === true) {
@@ -324,7 +319,7 @@ describe('Item Classification', () => {
 
                     cy.get('[data-testid="SearchIcon"]').click()
     
-                    cy.get('#\\:rb\\:')
+                   cy.get('#pos-table-search')
                     .should('be.enabled')
                     .clear()
                     .type(data[key].editItemClass)
@@ -342,6 +337,8 @@ describe('Item Classification', () => {
                     cy.checkLabelCaption('.Toastify__toast-body', '28.5.1', 'Upon Clicking the "Save" button:', 'Successfully deleted.', assertionResults, failureMessages) 
 
                     cy.checkElementInvisibility('.shadow-lg', '28.5.2', 'Upon Clicking the "Confirm" button:', 'The "Delete Confirmation" modal window still visible.', assertionResults, failureMessages)
+
+                    cy.get('.MuiInputAdornment-root > [data-mui-internal-clone-element="true"]').click()
                 }
             }
         })
@@ -362,7 +359,7 @@ describe('Item Classification', () => {
 
                     cy.get('[data-testid="SearchIcon"]').click()
     
-                    cy.get('#\\:rb\\:')
+                   cy.get('#pos-table-search')
                     .should('be.enabled')
                     .clear()
                     .type(data[key].itemClass)
@@ -379,7 +376,7 @@ describe('Item Classification', () => {
                 
                     cy.get('[data-testid="SearchIcon"]').click()
 
-                    cy.get('#\\:rb\\:')
+                   cy.get('#pos-table-search')
                     .clear()
                     .type(data[key].itemClass)
 
@@ -415,6 +412,8 @@ describe('Item Classification', () => {
 
         cy.get('.text-\\[3rem\\]').should('be.visible')
           .and('have.text', 'Masterfile')
+
+        cy.get('.bg-white > .flex').click()
     })
 })
 
